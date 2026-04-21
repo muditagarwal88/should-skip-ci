@@ -1,5 +1,10 @@
 # should-skip-ci
 
+## What's different in this fork
+
+
+
+
 [![CircleCI](https://circleci.com/gh/KnpLabs/should-skip-ci/tree/master.svg?style=svg)](https://circleci.com/gh/KnpLabs/should-skip-ci/tree/master)
 
 A CLI tool to skip a CI build that is not concerned by the latest changes.
